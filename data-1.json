@@ -1,0 +1,25 @@
+{
+  "messages": [
+    {
+      "id": "msg_001",
+      "user": "alice",
+      "content": "Hello team!",
+      "timestamp": "2023-09-06T10:30:45.123Z",
+      "channel": "general"
+    },
+    {
+      "id": "msg_002", 
+      "user": "bob",
+      "content": "Good morning everyone",
+      "timestamp": "2023-09-06T10:31:20.456Z",
+      "channel": "general"
+    },
+    {
+      "id": "msg_003",
+      "user": "charlie",
+      "content": "How's the project going?",
+      "timestamp": "2023-09-06T10:32:15.789Z", 
+      "channel": "development"
+    }
+  ]
+}
